@@ -1,0 +1,5 @@
+# Fin de línea: LF para gradlew, CRLF para .bat
+/gradlew        text eol=lf
+
+*.bat           text eol=crlf
+

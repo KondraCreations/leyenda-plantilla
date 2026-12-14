@@ -1,0 +1,181 @@
+{
+	"campana": {
+		"subtitle": "subtitles.aparecido.campana",
+		"sounds": [
+			{
+				"name": "minecraft:block/bell/bell_use01",
+				"stream": false,
+				"pitch": 0.5,
+				"attenuation_distance": 96
+			}
+		]
+	},
+	"pasos": {
+		"subtitle": "subtitles.aparecido.pasos",
+		"sounds": [
+			{
+				"name": "minecraft:step/stone1",
+				"stream": false,
+				"volume": 0.9,
+				"attenuation_distance": 96
+			},
+			{
+				"name": "minecraft:step/stone2",
+				"stream": false,
+				"volume": 0.9,
+				"attenuation_distance": 96
+			},
+			{
+				"name": "minecraft:step/stone3",
+				"stream": false,
+				"volume": 0.9,
+				"attenuation_distance": 96
+			}
+		]
+	},
+	"tarareo": {
+		"subtitle": "subtitles.aparecido.tarareo",
+		"sounds": [
+			{
+				"name": "minecraft:ambient/nether/soulsand_valley/mood2",
+				"stream": false,
+				"volume": 0.8,
+				"attenuation_distance": 96
+			},
+			{
+				"name": "minecraft:ambient/nether/soulsand_valley/mood3",
+				"stream": false,
+				"volume": 0.8,
+				"attenuation_distance": 96
+			}
+		]
+	},
+	"susurro": {
+		"subtitle": "subtitles.aparecido.susurro",
+		"sounds": [
+			{
+				"name": "minecraft:ambient/cave/cave2",
+				"stream": false
+			},
+			{
+				"name": "minecraft:ambient/cave/cave9",
+				"stream": false
+			}
+		]
+	},
+	"formar": {
+		"subtitle": "subtitles.aparecido.formar",
+		"sounds": [
+			{
+				"name": "minecraft:ambient/nether/soulsand_valley/mood1",
+				"stream": false,
+				"pitch": 0.6
+			}
+		]
+	},
+	"risa": {
+		"subtitle": "subtitles.aparecido.risa",
+		"sounds": [
+			{
+				"name": "minecraft:entity/witch/celebrate",
+				"stream": false,
+				"volume": 0.8,
+				"attenuation_distance": 96
+			}
+		]
+	},
+	"revelar": {
+		"subtitle": "subtitles.aparecido.revelar",
+		"sounds": [
+			{
+				"name": "minecraft:mob/warden/emerge",
+				"stream": false,
+				"volume": 0.8
+			}
+		]
+	},
+	"grito": {
+		"subtitle": "subtitles.aparecido.grito",
+		"sounds": [
+			{
+				"name": "minecraft:ambient/cave/cave13",
+				"stream": false,
+				"pitch": 1.4
+			},
+			{
+				"name": "minecraft:ambient/cave/cave14",
+				"stream": false,
+				"pitch": 1.4
+			}
+		]
+	},
+	"ataque": {
+		"subtitle": "subtitles.aparecido.ataque",
+		"sounds": [
+			{
+				"name": "minecraft:entity/player/attack/sweep1",
+				"stream": false,
+				"pitch": 0.6
+			},
+			{
+				"name": "minecraft:entity/player/attack/sweep2",
+				"stream": false,
+				"pitch": 0.6
+			}
+		]
+	},
+	"desvanecer": {
+		"subtitle": "subtitles.aparecido.desvanecer",
+		"sounds": [
+			{
+				"name": "minecraft:mob/phantom/swoop1",
+				"stream": false,
+				"pitch": 0.5
+			},
+			{
+				"name": "minecraft:mob/phantom/swoop2",
+				"stream": false,
+				"pitch": 0.5
+			}
+		]
+	},
+	"musica": {
+		"subtitle": "subtitles.aparecido.musica",
+		"sounds": [
+			{
+				"name": "minecraft:music/game/ancestry",
+				"stream": true
+			}
+		]
+	},
+	"carrera": {
+		"subtitle": "subtitles.aparecido.carrera",
+		"sounds": [
+			{
+				"name": "minecraft:mob/warden/heartbeat_1",
+				"stream": false,
+				"attenuation_distance": 48
+			}
+		]
+	},
+	"corrupcion": {
+		"subtitle": "subtitles.aparecido.corrupcion",
+		"sounds": [
+			{
+				"name": "minecraft:mob/warden/sonic_boom1",
+				"stream": false,
+				"volume": 0.6
+			}
+		]
+	},
+	"glitch": {
+		"subtitle": "subtitles.aparecido.glitch",
+		"sounds": [
+			{
+				"name": "minecraft:block/amethyst/shimmer",
+				"stream": false,
+				"attenuation_distance": 32
+			}
+		]
+	}
+}

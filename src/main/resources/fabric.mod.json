@@ -1,0 +1,44 @@
+{
+	"schemaVersion": 1,
+	"id": "aparecido",
+	"version": "${version}",
+	"name": "El Aparecido",
+	"description": "El Aparecido: leyenda de ejemplo de la plantilla del studio.",
+	"authors": [
+		"Dukelo"
+	],
+	"license": "All-Rights-Reserved",
+	"icon": "assets/aparecido/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"org.astral.leyenda.aparecido.Aparecido"
+		],
+		"client": [
+			"org.astral.leyenda.aparecido.cliente.AparecidoClient"
+		],
+		"modmenu": [
+			"org.astral.leyenda.aparecido.cliente.ModMenuIntegration"
+		],
+		"fabric-datagen": [
+			"org.astral.leyenda.aparecido.datagen.AparecidoDataGenerator"
+		]
+	},
+	"mixins": [
+		"aparecido.mixins.json",
+		{
+			"config": "aparecido.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*",
+		"geckolib": ">=4.6.6"
+	},
+	"suggests": {
+		"modmenu": "*"
+	}
+}

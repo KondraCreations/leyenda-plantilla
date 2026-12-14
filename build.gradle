@@ -1,0 +1,111 @@
+plugins {
+	id 'net.fabricmc.fabric-loom-remap' version "${loom_version}"
+	id 'maven-publish'
+}
+
+base {
+	archivesName = project.archives_name
+}
+
+repositories {
+	// GeckoLib: modelos y animaciones de Blockbench para las criaturas
+	maven { url = "https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/" }
+	maven { url = "https://api.modrinth.com/maven"; content { includeGroup "maven.modrinth" } }
+	// Mod Menu: solo para compilar el acceso opcional a la pantalla de opciones
+	maven { url = "https://maven.terraformersmc.com/releases/"; content { includeGroup "com.terraformersmc" } }
+}
+
+loom {
+	splitEnvironmentSourceSets()
+
+	mods {
+		"aparecido" {
+			sourceSet sourceSets.main
+			sourceSet sourceSets.client
+		}
+	}
+
+	runs {
+		client {
+			client()
+			configName = "Aparecido Cliente"
+			ideConfigGenerated false
+			runDir "run"
+		}
+		server {
+			server()
+			configName = "Aparecido Servidor"
+			ideConfigGenerated false
+			runDir "run/server"
+		}
+	}
+}
+
+fabricApi {
+	configureDataGeneration {
+		client = true
+		modId = "aparecido"
+	}
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	mappings loom.officialMojangMappings()
+
+	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+
+	modImplementation "software.bernie.geckolib:geckolib-fabric-${project.minecraft_version}:${project.geckolib_version}"
+
+	// Opcional: con Mod Menu instalado, su boton de configuracion abre el menu del mod
+	modCompileOnly "com.terraformersmc:modmenu:${project.modmenu_version}"
+}
+
+processResources {
+	def version = project.version
+	inputs.property "version", version
+
+	filesMatching("fabric.mod.json") {
+		expand "version": version
+	}
+}
+
+// Java 21: compilar y ejecutar Minecraft con la misma version, tenga el IDE el JDK que tenga
+java {
+	toolchain {
+		languageVersion = JavaLanguageVersion.of(21)
+	}
+
+	withSourcesJar()
+}
+
+tasks.withType(JavaCompile).configureEach {
+	options.release = 21
+	options.encoding = "UTF-8"
+}
+
+tasks.withType(JavaExec).configureEach {
+	javaLauncher = javaToolchains.launcherFor {
+		languageVersion = JavaLanguageVersion.of(21)
+	}
+}
+
+jar {
+	def projectName = project.name
+	inputs.property "projectName", projectName
+
+	from("LICENSE") {
+		rename { "${it}_$projectName" }
+	}
+}
+
+publishing {
+	publications {
+		create("mavenJava", MavenPublication) {
+			from components.java
+		}
+	}
+
+	repositories {
+	}
+}

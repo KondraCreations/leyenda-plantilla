@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "org.astral.leyenda.aparecido.cliente.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"FogRendererMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
