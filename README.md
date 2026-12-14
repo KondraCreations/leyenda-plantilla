@@ -1,6 +1,6 @@
 # El Aparecido (plantilla de leyendas)
 
-Plantilla de mod para Minecraft 1.21.1 con Fabric (Mojmap) y GeckoLib. Es la base de todas las leyendas del studio. La leyenda de ejemplo es **El Aparecido** (id `aparecido`). Necesita **Fabric API** y **GeckoLib**.
+Plantilla de mod para Minecraft 1.21.1 con Fabric (Mojmap) y GeckoLib. Es la base de todas las leyendas del studio. La leyenda de ejemplo es **El Aparecido** (id `aparecido`): un zombi vanilla con ojos rojos que brillan. Usa el modelo de zombi, las texturas del zombi y del ahogado de Minecraft y sonidos vanilla, así que funciona sin arte propio. Necesita **Fabric API** y **GeckoLib**.
 
 ## Qué trae
 
@@ -46,7 +46,7 @@ Revisa después:
    | Cuerpo (según la fase) | `idle`, `walk`, `run`, `corrupcion`, `reveal`, `vanish` |
    | Acciones (se disparan) | `look_back`, `attack`, `scream`, `teleport_out`, `teleport_in`, `glitch_cabeza`, `glitch_cabeza_giro` |
 
-   Su nombre completo es `animation.<id>.<nombre>`. Texturas usadas: `<id>.png`, `<id>_glowmask.png`, `<id>_revelado.png` y `<id>_revelado_glowmask.png`.
+   Su nombre completo es `animation.<id>.<nombre>`. El ejemplo usa las texturas vanilla `minecraft:textures/entity/zombie/zombie.png` (normal) y `drowned.png` (revelado), y `<id>_ojos.png` para los ojos brillantes (`OjosLayer`). Pon tus texturas en `textures/entity/` y cambia las rutas en `<Clase>Model`. Conserva los nombres de los huesos: `root`, `body`, `head`, `eyes`, `arm_right`, `arm_left`, `robe` (las piernas `leg_right` y `leg_left` cuelgan de él).
 3. **Sonidos.** `sounds.json` apunta a sonidos de Minecraft de relleno. Cambia cada `name` por tu `.ogg` en `assets/<id>/sounds/` (por ejemplo `"name": "<id>:musica"`). La música es un bucle: usa un `.ogg` que se pueda repetir.
 4. **Icono.** Reemplaza `assets/<id>/icon.png`.
 5. **Release.** Cambia el título en `.github/workflows/build.yml` (`--title "El Aparecido ${TAG#v}"`) si el reemplazo no lo dejó bien.

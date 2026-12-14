@@ -4,7 +4,6 @@ import net.minecraft.client.renderer.culling.Frustum;
 import net.minecraft.client.renderer.entity.EntityRendererProvider;
 import org.astral.leyenda.aparecido.entidad.AparecidoEntity;
 import software.bernie.geckolib.renderer.GeoEntityRenderer;
-import software.bernie.geckolib.renderer.layer.AutoGlowingGeoLayer;
 import org.jetbrains.annotations.NotNull;
 
 public class AparecidoRenderer extends GeoEntityRenderer<AparecidoEntity> {
@@ -13,7 +12,7 @@ public class AparecidoRenderer extends GeoEntityRenderer<AparecidoEntity> {
 		super(context, new AparecidoModel());
 		this.shadowRadius = 0.35F;
 		// Capa de ojos brillantes
-		addRenderLayer(new AutoGlowingGeoLayer<>(this));
+		addRenderLayer(new OjosLayer(this));
 	}
 
 	@Override

@@ -14,19 +14,31 @@
 		"subtitle": "subtitles.aparecido.pasos",
 		"sounds": [
 			{
-				"name": "minecraft:step/stone1",
+				"name": "minecraft:mob/zombie/step1",
 				"stream": false,
 				"volume": 0.9,
 				"attenuation_distance": 96
 			},
 			{
-				"name": "minecraft:step/stone2",
+				"name": "minecraft:mob/zombie/step2",
 				"stream": false,
 				"volume": 0.9,
 				"attenuation_distance": 96
 			},
 			{
-				"name": "minecraft:step/stone3",
+				"name": "minecraft:mob/zombie/step3",
+				"stream": false,
+				"volume": 0.9,
+				"attenuation_distance": 96
+			},
+			{
+				"name": "minecraft:mob/zombie/step4",
+				"stream": false,
+				"volume": 0.9,
+				"attenuation_distance": 96
+			},
+			{
+				"name": "minecraft:mob/zombie/step5",
 				"stream": false,
 				"volume": 0.9,
 				"attenuation_distance": 96
@@ -37,16 +49,25 @@
 		"subtitle": "subtitles.aparecido.tarareo",
 		"sounds": [
 			{
-				"name": "minecraft:ambient/nether/soulsand_valley/mood2",
+				"name": "minecraft:mob/zombie/say1",
 				"stream": false,
 				"volume": 0.8,
-				"attenuation_distance": 96
+				"attenuation_distance": 96,
+				"pitch": 0.6
 			},
 			{
-				"name": "minecraft:ambient/nether/soulsand_valley/mood3",
+				"name": "minecraft:mob/zombie/say2",
 				"stream": false,
 				"volume": 0.8,
-				"attenuation_distance": 96
+				"attenuation_distance": 96,
+				"pitch": 0.6
+			},
+			{
+				"name": "minecraft:mob/zombie/say3",
+				"stream": false,
+				"volume": 0.8,
+				"attenuation_distance": 96,
+				"pitch": 0.6
 			}
 		]
 	},
@@ -67,7 +88,7 @@
 		"subtitle": "subtitles.aparecido.formar",
 		"sounds": [
 			{
-				"name": "minecraft:ambient/nether/soulsand_valley/mood1",
+				"name": "minecraft:mob/zombie/infect",
 				"stream": false,
 				"pitch": 0.6
 			}
@@ -98,14 +119,14 @@
 		"subtitle": "subtitles.aparecido.grito",
 		"sounds": [
 			{
-				"name": "minecraft:ambient/cave/cave13",
+				"name": "minecraft:mob/zombie/hurt1",
 				"stream": false,
-				"pitch": 1.4
+				"pitch": 0.6
 			},
 			{
-				"name": "minecraft:ambient/cave/cave14",
+				"name": "minecraft:mob/zombie/hurt2",
 				"stream": false,
-				"pitch": 1.4
+				"pitch": 0.6
 			}
 		]
 	},
@@ -113,12 +134,17 @@
 		"subtitle": "subtitles.aparecido.ataque",
 		"sounds": [
 			{
-				"name": "minecraft:entity/player/attack/sweep1",
+				"name": "minecraft:mob/zombie/wood1",
 				"stream": false,
 				"pitch": 0.6
 			},
 			{
-				"name": "minecraft:entity/player/attack/sweep2",
+				"name": "minecraft:mob/zombie/wood2",
+				"stream": false,
+				"pitch": 0.6
+			},
+			{
+				"name": "minecraft:mob/zombie/wood3",
 				"stream": false,
 				"pitch": 0.6
 			}
@@ -128,14 +154,9 @@
 		"subtitle": "subtitles.aparecido.desvanecer",
 		"sounds": [
 			{
-				"name": "minecraft:mob/phantom/swoop1",
+				"name": "minecraft:mob/zombie/death",
 				"stream": false,
-				"pitch": 0.5
-			},
-			{
-				"name": "minecraft:mob/phantom/swoop2",
-				"stream": false,
-				"pitch": 0.5
+				"pitch": 0.6
 			}
 		]
 	},
