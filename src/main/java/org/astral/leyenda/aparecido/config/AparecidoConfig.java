@@ -1,7 +1,7 @@
 package org.astral.leyenda.aparecido.config;
 
-import org.astral.leyenda.aparecido.config.ajuste.Setting;
-import org.astral.leyenda.aparecido.config.ajuste.SettingGroup;
+import org.astral.leyenda.aparecido.config.setting.Setting;
+import org.astral.leyenda.aparecido.config.setting.SettingGroup;
 import org.jetbrains.annotations.NotNull;
 
 import java.util.List;

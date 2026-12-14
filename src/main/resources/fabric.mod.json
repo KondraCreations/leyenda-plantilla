@@ -15,10 +15,10 @@
 			"org.astral.leyenda.aparecido.Aparecido"
 		],
 		"client": [
-			"org.astral.leyenda.aparecido.cliente.AparecidoClient"
+			"org.astral.leyenda.aparecido.client.AparecidoClient"
 		],
 		"modmenu": [
-			"org.astral.leyenda.aparecido.cliente.ModMenuIntegration"
+			"org.astral.leyenda.aparecido.client.ModMenuIntegration"
 		],
 		"fabric-datagen": [
 			"org.astral.leyenda.aparecido.datagen.AparecidoDataGenerator"
